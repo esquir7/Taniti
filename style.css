@@ -1,0 +1,242 @@
+:root {
+    --deep-green: #0A400C;
+    --sage-green: #819067;
+    --soft-beige: #B1AB86;
+    --light-cream: #FEFAE0;
+}
+
+/* ===== GLOBAL ===== */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--light-cream);
+    color: var(--deep-green);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+section {
+    padding: 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== NAVIGATION ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--deep-green);
+    padding: 1rem;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+}
+
+.search-container input {
+    padding: 0.4rem;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-container button {
+    padding: 0.4rem;
+    border: none;
+    background-color: var(--soft-beige);
+    color: var(--deep-green);
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+/* ===== HERO & IMAGES ===== */
+.hero img, section img {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 1rem 0;
+}
+
+/* ===== CARDS ===== */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: var(--soft-beige);
+    padding: 1rem;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s, opacity 0.4s ease;
+}
+
+.card img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    background-color: var(--deep-green);
+    color: var(--light-cream);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    background-color: var(--sage-green);
+}
+
+/* ===== BUTTONS ===== */
+.btn, .filter-btn {
+    padding: 0.6rem 1.2rem;
+    background-color: var(--deep-green);
+    color: var(--light-cream);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover, .filter-btn:hover {
+    background-color: var(--sage-green);
+}
+
+/* ===== EMERGENCY INFO ===== */
+.emergency-info {
+    background-color: #ffe0e0;
+    border-left: 5px solid red;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.emergency-info h2 {
+    color: red;
+}
+
+.emergency-info button {
+    background-color: red;
+    color: white;
+    padding: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.emergency-info button:hover {
+    background-color: darkred;
+}
+
+/* ===== FORM ===== */
+form {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 0.4rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* ===== BOTTOM NAV ===== */
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--sage-green);
+    padding: 0.6rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+
+.bottom-nav a:hover {
+    color: var(--soft-beige);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+    section {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+footer {
+    background-color: var(--deep-green);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+footer .image-credits {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6); /* softer text */
+    line-height: 1.4;
+    margin-top: 0.5rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}

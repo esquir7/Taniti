@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip to Taniti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Welcome to Taniti</a>
+        <ul class="nav-links">
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="lodging.html">Lodging</a></li>
+            <li><a href="transportation.html">Transportation</a></li>
+            <li><a href="safety.html">Health & Safety</a></li>
+            <li><a href="plan-your-trip.html">Plan Your Trip</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section style="padding-top:80px;">
+    <h1>Plan Your Trip to Taniti</h1>
+    <p>
+        Fill out the form below to customize your trip.  
+        This is a simulation — no real bookings will be made.
+    </p>
+
+    <form id="tripForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="dates">Travel Dates:</label>
+        <input type="text" id="dates" placeholder="MM/DD/YYYY - MM/DD/YYYY" required>
+
+        <label>Choose Your Activities:</label><br>
+        <input type="checkbox" name="activity" value="Beach Day"> Beach Day<br>
+        <input type="checkbox" name="activity" value="Rainforest Hike"> Rainforest Hike<br>
+        <input type="checkbox" name="activity" value="Volcano Tour"> Volcano Tour<br>
+        <input type="checkbox" name="activity" value="Fishing Trip"> Fishing Trip<br>
+        <input type="checkbox" name="activity" value="Nightlife Tour"> Nightlife Tour<br>
+
+        <label for="notes">Additional Notes:</label>
+        <textarea id="notes"></textarea>
+
+        <button type="submit" class="btn">Submit Plan</button>
+    </form>
+
+    <div id="confirmation" style="margin-top: 2rem; display:none;">
+        <h2>Your Trip Summary</h2>
+        <p id="summaryText"></p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Taniti Tourism Board</p>
+    <p class="image-credits">
+        Image Credits: Brečić, M. (n.d.). <i>Aerial view of tropical islands</i>. Unsplash. https://unsplash.com/photos/KM_2rd1Psxg | 
+        Melnychuk, N. (n.d.). <i>Beach sunset view</i>. Unsplash. https://unsplash.com/photos/A9nbtHFhlB8 | 
+        Pankiv, E. (n.d.). <i>Cyclists in tropical city street</i>. Unsplash. https://unsplash.com/photos/SOJN8eGLYxM | 
+        Markstaller, S. (n.d.). <i>Colorful alley with laundry</i>. Unsplash. https://unsplash.com/photos/txowCw4PulU | 
+        Kubo, A. (n.d.). <i>Crowded night market</i>. Unsplash. https://unsplash.com/photos/fDvIUcmu_IY | 
+        Shcheglov, G. (n.d.). <i>Island ferry docked</i>. Unsplash. https://unsplash.com/photos/lj7fxCMxk3g | 
+        Stoyl, S. (n.d.). <i>Island coastline aerial view</i>. Unsplash. https://unsplash.com/photos/q2rFjBBheIE
+    </p>
+</footer>
+
+
+<div class="bottom-nav">
+    <a href="index.html"><i class="fas fa-home"></i><span>Home</span></a>
+    <a href="attractions.html"><i class="fas fa-umbrella-beach"></i><span>Attractions</span></a>
+    <a href="lodging.html"><i class="fas fa-bed"></i><span>Lodging</span></a>
+    <a href="transportation.html"><i class="fas fa-bus"></i><span>Transportation</span></a>
+    <a href="safety.html"><i class="fas fa-shield-alt"></i><span>Safety</span></a>
+    <a href="plan-your-trip.html"><i class="fas fa-calendar-alt"></i><span>Plan</span></a>
+</div>
+
+</body>
+</html>

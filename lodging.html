@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lodging in Taniti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Welcome to Taniti</a>
+        <ul class="nav-links">
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="lodging.html">Lodging</a></li>
+            <li><a href="transportation.html">Transportation</a></li>
+            <li><a href="safety.html">Health & Safety</a></li>
+            <li><a href="plan-your-trip.html">Plan Your Trip</a></li>
+        </ul>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search...">
+            <button>🔍</button>
+        </div>
+    </nav>
+</header>
+
+<section style="padding-top: 80px;">
+    <h1>Find Your Perfect Stay</h1>
+    <p>
+        Whether you’re traveling on a budget, planning a romantic escape, or bringing the whole family, 
+        Taniti offers a wide range of accommodations — from hostels to luxurious four-star resorts.  
+        All lodging is strictly regulated and regularly inspected for quality.
+    </p>
+</section>
+
+<section>
+    <h2>Filter by Budget & Features</h2>
+    <div>
+        <button class="filter-btn" data-budget="all">All</button>
+        <button class="filter-btn" data-budget="150">Under $150</button>
+        <button class="filter-btn" data-budget="300">Under $300</button>
+        <button class="filter-btn" data-budget="family">Family-Friendly</button>
+    </div>
+
+    <div class="card-grid">
+        <article class="card lodging-item" data-price="50" data-type="budget">
+            <img src="images/eugenia-pankiv-SOJN8eGLYxM-unsplash.jpg" alt="Hostel">
+            <h2>Taniti Hostel</h2>
+            <p>
+                Perfect for backpackers, our hostel offers clean, shared rooms in the heart of Taniti City.  
+                Social, affordable, and close to all major attractions. $50/night.
+            </p>
+        </article>
+
+        <article class="card lodging-item" data-price="120" data-type="family">
+            <img src="images/nataliya-melnychuk-A9nbtHFhlB8-unsplash.jpg" alt="Bed and Breakfast">
+            <h2>Seaside B&B</h2>
+            <p>
+                Wake up to ocean views and fresh, homemade breakfasts in this cozy, family-run bed and breakfast. $120/night.
+            </p>
+        </article>
+
+        <article class="card lodging-item" data-price="250" data-type="family">
+            <img src="images/marko-brecic-KM_2rd1Psxg-unsplash.jpg" alt="Family Resort">
+            <h2>Family Resort</h2>
+            <p>
+                An all-inclusive resort with pools, kid-friendly activities, and evening entertainment for the whole family. $250/night.
+            </p>
+        </article>
+
+        <article class="card lodging-item" data-price="400" data-type="luxury">
+            <img src="images/samielle-stoyl-q2rFjBBheIE-unsplash.jpg" alt="Luxury Hotel">
+            <h2>Four-Star Luxury</h2>
+            <p>
+                Experience the height of island luxury with fine dining, spa services, and premium suites overlooking the bay. $400/night.
+            </p>
+        </article>
+    </div>
+</section>
+<footer>
+    <p>&copy; 2025 Taniti Tourism Board</p>
+    <p class="image-credits">
+        Image Credits: Brečić, M. (n.d.). <i>Aerial view of tropical islands</i>. Unsplash. https://unsplash.com/photos/KM_2rd1Psxg | 
+        Melnychuk, N. (n.d.). <i>Beach sunset view</i>. Unsplash. https://unsplash.com/photos/A9nbtHFhlB8 | 
+        Pankiv, E. (n.d.). <i>Cyclists in tropical city street</i>. Unsplash. https://unsplash.com/photos/SOJN8eGLYxM | 
+        Markstaller, S. (n.d.). <i>Colorful alley with laundry</i>. Unsplash. https://unsplash.com/photos/txowCw4PulU | 
+        Kubo, A. (n.d.). <i>Crowded night market</i>. Unsplash. https://unsplash.com/photos/fDvIUcmu_IY | 
+        Shcheglov, G. (n.d.). <i>Island ferry docked</i>. Unsplash. https://unsplash.com/photos/lj7fxCMxk3g | 
+        Stoyl, S. (n.d.). <i>Island coastline aerial view</i>. Unsplash. https://unsplash.com/photos/q2rFjBBheIE
+    </p>
+</footer>
+
+
+<div class="bottom-nav">
+    <a href="index.html"><i class="fas fa-home"></i><span>Home</span></a>
+    <a href="attractions.html"><i class="fas fa-umbrella-beach"></i><span>Attractions</span></a>
+    <a href="lodging.html"><i class="fas fa-bed"></i><span>Lodging</span></a>
+    <a href="transportation.html"><i class="fas fa-bus"></i><span>Transportation</span></a>
+    <a href="safety.html"><i class="fas fa-shield-alt"></i><span>Safety</span></a>
+    <a href="plan-your-trip.html"><i class="fas fa-calendar-alt"></i><span>Plan</span></a>
+</div>
+
+</body>
+</html>
